@@ -9,7 +9,7 @@
 </head>
 
 <body>
-    <form action="" method="post">
+    <form>
         <div class="left">
             <section>
                 <div>
@@ -24,46 +24,50 @@
         </div>
         <div class="right">
             <section>
-                <div class="form-des">Lorem ipsum dolor sit amet consectetur adipisicing elit. <br>Sign up
+                <div class="form-des">Lorem ipsum dolor sit amet consectetur adipisicing elit. Lorem ipsum dolor sit
+                    amet
+                    consectetur adipisicing elitconsectetur adipisicing elit. consectetur adipisicing elit.adipisicing
+                    adipisicing
+                    elit. <br>Sign up
                     <span>now</span>
                     to get started.
                 </div>
-                <div class="form-act">You know <span>you</span> want to.</div>
+                <div class="form-act">You <span>know</span> you want to.</div>
             </section>
             <section class="form">
-                <div class="form-text">Let's do this!</div>
+                <p class="form-text">Let's do this!</p>
                 <div>
                     <label for="fn">FIRST NAME</label>
-                    <input type="text" id="fn" name="first-name">
+                    <input type="text" id="fn" name="first-name" minlength="1">
                 </div>
                 <div>
                     <label for="ln">LAST NAME</label>
-                    <input type="text" id="ln" name="last-name">
+                    <input type="text" id="ln" name="last-name" minlength="1">
                 </div>
                 <div>
                     <label for="mail">EMAIL</label>
-                    <input type="email" id="mail" name="email">
+                    <input type="email" id="mail" name="email" required>
                 </div>
                 <div>
                     <label for="number">PHONE NUMBER</label>
-                    <input type="tel" id="number" name="phone-number">
+                    <input type="tel" id="number" name="phone-number" minlength="10" required>
                 </div>
                 <div>
                     <label for="pw">PASSWORD</label>
-                    <input type="password" id="pw" name="password">
+                    <input type="password" id="pw" name="password" minlength="8" required>
                 </div>
                 <div>
                     <label for="cfpw">CONFIRM PASSWORD</label>
-                    <input type="password" id="cfpw" name="confirm-password">
+                    <input type="password" id="cfpw" name="confirm-password" minlength="8" required>
                 </div>
             </section>
             <section>
                 <div>
-                    <button>Create Account</button>
+                    <button type="submit" value="submit">Create Account</button>
                 </div>
             </section>
             <section>
-                <p>Already have an account?<a href="">Log in</a></p>
+                <p class="last-text">Already have an account? <a href="">Log in</a></p>
             </section>
         </div>
     </form>
