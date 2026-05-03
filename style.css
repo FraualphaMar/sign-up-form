@@ -1,8 +1,87 @@
-  @font-face {
-    font-family: "typewriter";
-    src:
-      url("fonts/mom___-webfont.woff2") format("woff2"),
-      url("fonts/mom___-webfont.woff") format("woff");
-    font-weight: normal;
-    font-style: normal;
-  }
+/* page in the left */
+form{
+  display:flex;
+}
+.left{
+  flex:30%;
+  display:flex;
+}
+.right{
+  flex:70%;
+  padding:4rem;
+  margin:0;
+  font-size:30px;
+}
+.bg{
+  position:absolute;
+  width:35%;
+  height:100vh;
+}
+.credit{
+  position:absolute;
+  color:white;
+  opacity:0.6;
+  bottom:0;
+}
+.logo-container{
+  display:flex;
+  position:relative;
+  background-color:gold;
+  opacity:0.3;
+  width:35vw;
+  height:10vh;
+  align-items:center;
+  justify-content:center;
+  margin-top:15vh;
+}
+.icon{
+  width:auto;
+  height:9vh;
+}
+.icon-text{
+  color:white;
+  font-size:2rem;
+}
+/* page in the right */
+.form-des{
+  padding-bottom:1.5rem;
+  padding-top:6rem;
+}
+.form-act{
+  padding-bottom:4rem;
+}
+span{
+  font-style: italic;
+}
+.form{
+  
+}
+
+label{
+  font-size:0.5rem;
+  display:inline-block;
+  position:absolute;
+  width:50%;
+  height:auto;
+}
+
+input{
+  
+}
+input::placeholder{
+  opacity:0.4;
+  font-size:0.8rem;
+}
+input:focus{
+  border-color:blue;
+}
+input:user-invalid{
+  border-color:red;
+}
+button[type=submit]{
+  font-size:1rem;
+  background-color:rgb(249, 212, 0);
+  color:white;
+  border:none;
+  font-weight:bold;
+}
