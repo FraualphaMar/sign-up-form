@@ -48,29 +48,22 @@ form{
   padding-top:6rem;
 }
 .form-act{
-  padding-bottom:4rem;
+  padding-bottom:1.5rem;
 }
 span{
   font-style: italic;
 }
 .form{
-  
+  background-color:gold;
+  opacity:0.5;
+  padding-bottom:0.5rem;
 }
-
 label{
-  font-size:0.5rem;
-  display:inline-block;
+  font-size:0.6rem;
   position:absolute;
-  width:50%;
-  height:auto;
 }
-
 input{
-  
-}
-input::placeholder{
-  opacity:0.4;
-  font-size:0.8rem;
+  font-size:1rem;
 }
 input:focus{
   border-color:blue;
@@ -80,8 +73,7 @@ input:user-invalid{
 }
 button[type=submit]{
   font-size:1rem;
-  background-color:rgb(249, 212, 0);
-  color:white;
-  border:none;
+  background-color:rgb(255, 219, 15);
   font-weight:bold;
+  padding:10px;
 }
