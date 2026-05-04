@@ -1,4 +1,7 @@
 /* page in the left */
+body{
+  font-family:"Times New Roman", sans-serif;
+}
 form{
   display:flex;
 }
@@ -22,12 +25,13 @@ form{
   color:white;
   opacity:0.6;
   bottom:0;
+  font-size:12px;
 }
 .logo-container{
   display:flex;
   position:relative;
-  background-color:gold;
-  opacity:0.3;
+  background-color:black;
+  opacity:0.5;
   width:35vw;
   height:10vh;
   align-items:center;
